@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MealScape Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --fg:#1c1c1e; --muted:#6b6b70; --bg:#fff;
+        --rule:#e3e3e6; --link:#2b7a4b; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg:#ececf1; --muted:#a1a1a8; --bg:#131316; --rule:#2c2c31; --link:#7ec89b; }
+}
+* { box-sizing: border-box; }
+body { margin:0 auto; padding:2.5rem 1.25rem 4rem; max-width:44rem;
+       background:var(--bg); color:var(--fg);
+       font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       -webkit-text-size-adjust:100%; }
+h1 { font-size:1.8rem; line-height:1.25; margin:0 0 .35rem; letter-spacing:-.02em; }
+h2 { font-size:1.15rem; margin:2.25rem 0 .6rem; padding-top:1.1rem;
+     border-top:1px solid var(--rule); letter-spacing:-.01em; }
+p, li { margin:.7rem 0; }
+ul { padding-left:1.25rem; }
+a { color:var(--link); }
+code { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.9em; }
+.updated { color:var(--muted); font-size:.9rem; margin:0 0 2rem; }
+footer { margin-top:3rem; padding-top:1.1rem; border-top:1px solid var(--rule);
+         color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<h1>MealScape Privacy Policy</h1>
+<p class="updated">Last updated: 15 September 2026</p>
+<h2>The short version</h2>
+<p><strong>Your journal stays yours.</strong> Everything you log — photos, notes, hashtags, measurements, calories — is stored on your device and, if you use iCloud, in your own private iCloud database. None of it is ever sent to us. There is no account and no advertising.</p>
+<p>MealScape can send <strong>technical diagnostics about the app itself</strong> — how fast it launched, which screens were opened, and crash reports — so that problems can be found and the app improved. This is <strong>switched off unless you turn it on</strong> in <strong>Settings → Diagnostics → App Monitoring</strong>, and it never includes anything you have logged.</p>
+<h2>What the app stores, and where</h2>
+<p>Everything you log — photos, notes, hashtags, timestamps, weight and waist measurements, your height, and any calorie values you enter — is stored on your device.</p>
+<p>If you are signed into iCloud, that same data is mirrored to <strong>your own private iCloud database</strong> (CloudKit container <code>iCloud.com.fatty-liver-labs.MealSnap</code>) so your iPhone and iPad show the same log. This database belongs to your Apple ID. The developer of MealScape cannot read it, cannot list it, and cannot recover it for you. Apple's iCloud terms and privacy policy govern that storage.</p>
+<p>If you are not signed into iCloud, MealScape works exactly the same way, entirely offline, with no sync.</p>
+<p>Your height and a few display preferences (log order, weight unit, whether the calorie field is shown) are stored on the device. The calorie preference is also mirrored through your own iCloud key-value storage so it follows you between your devices.</p>
+<h2>Camera and photo library</h2>
+<ul>
+<li><strong>Camera</strong> is used only when you take a photo of a meal. Photos go straight into your log.</li>
+<li><strong>Photo library reading</strong> happens through Apple's system picker, which hands the app only the pictures you select. MealScape never gets access to your library.</li>
+<li><strong>Photo library adding</strong> is requested only if you tap "Save Photos to Library" on an entry, and only writes the photos from that entry.</li>
+</ul>
+<h2>Sending feedback</h2>
+<p>If you choose to send feedback from inside the app, MealScape opens Apple's mail composer with a message you can read and edit before sending. It may attach technical diagnostics about crashes and launches (device model, iOS version, and crash reports the system recorded for this app). No journal content, photo, or measurement is included. Nothing is sent unless you tap Send, and the message goes to the developer's email address like any other email. It is never used for advertising or shared with anyone.</p>
+<h2>Exporting and sharing</h2>
+<p>Export writes a zip containing your entries as plain JSON and your photos as JPEG files, and hands it to the iOS share sheet. Sharing a single entry works the same way. Where those files go is entirely your choice — the app does not upload them anywhere.</p>
+<h2>App monitoring (diagnostics)</h2>
+<p>MealScape can report on its own health and performance to a third-party application-monitoring service, used by the developer under contract and solely for this purpose. <strong>The point of it is to improve the app</strong>: to see which screens are slow, catch crashes that are never reported by hand, and confirm that a fix actually worked.</p>
+<p><strong>It is off by default.</strong> Nothing described in this section is collected unless you switch <strong>Settings → Diagnostics → App Monitoring</strong> on yourself. You can switch it off again at any time, and collection stops immediately.</p>
+<p><strong>What it sends:</strong></p>
+<ul>
+<li>App version and build, device model, iOS version, screen size, and network type (Wi-Fi or cellular).</li>
+<li>How long the app took to launch, and timings for the screens you open.</li>
+<li>Interactions as anonymous events — that a tap or a screen change happened, not what you typed or logged.</li>
+<li>Crashes and errors, including crash reports and counts of failed network requests.</li>
+<li>A randomly generated installation identifier and session identifier, so events from one run of the app can be grouped together. This is not your Apple ID, not your name, and not the device's advertising identifier.</li>
+<li>Because the app contacts the monitoring service over the internet, that service necessarily sees your device's IP address — that is unavoidable in making any network request. MealScape asks the service for its lower of two collection levels, which excludes location and behavioural profiling, but we cannot promise the IP itself is never used to infer an approximate region.</li>
+</ul>
+<p><strong>What it never sends:</strong> your entries, photos, notes, hashtags, measurements, height, calorie values, or any text you type. Screen and session recording is switched off.</p>
+<p>This data is used only to find and fix problems and to improve MealScape. It is not used for advertising, not sold, and not shared with anyone beyond the monitoring provider that stores it on the developer's behalf.</p>
+<h2>Third parties</h2>
+<p>The application-monitoring component described above is the only third-party SDK in MealScape, and it is inactive unless you switch monitoring on. There are no advertising SDKs. MealScape does not use the Advertising Identifier and does not track you across other companies' apps or websites.</p>
+<h2>Children</h2>
+<p>MealScape is not directed at children. It has no account and asks for no personal information from anyone, including children. The only data that can leave the device is the technical app diagnostics described above, which are off unless switched on.</p>
+<h2>Deleting your data</h2>
+<p>Deleting the app removes the local copy. To delete the iCloud copy, use Settings → your name → iCloud → Manage Account Storage on your device, or delete individual entries in the app before deleting it.</p>
+<h2>Changes</h2>
+<p>If this policy ever changes, the updated version will be posted at this address with a new date at the top.</p>
+<h2>Contact</h2>
+<p><a href="mailto:main.map9479@fastmail.com">main.map9479@fastmail.com</a></p>
+<footer><a href="./">Support</a></footer>
+</body>
+</html>

@@ -29,7 +29,7 @@ footer { margin-top:3rem; padding-top:1.1rem; border-top:1px solid var(--rule);
 </head>
 <body>
 <h1>MealScape Privacy Policy</h1>
-<p class="updated">Last updated: 31 October 2026</p>
+<p class="updated">Last updated: 25 December 2026</p>
 <h2>The short version</h2>
 <p><strong>Your journal stays yours.</strong> Everything you log — photos, notes, hashtags, measurements, calories — is stored on your device and, if you use iCloud, in your own private iCloud database. None of it is ever sent to us. There is no account and no advertising.</p>
 <p><strong>AI features are optional and off by default.</strong> If you switch them on with your own Anthropic API key, the entries an AI feature needs are sent from your device directly to Anthropic's Claude API — never to us. See <strong>AI features</strong> below.</p>
@@ -46,7 +46,8 @@ footer { margin-top:3rem; padding-top:1.1rem; border-top:1px solid var(--rule);
 <li><strong>Photo library adding</strong> is requested only if you tap "Save Photos to Library" on an entry, and only writes the photos from that entry.</li>
 </ul>
 <h2>Sending feedback</h2>
-<p>If you choose to send feedback from inside the app, MealScape opens Apple's mail composer with a message you can read and edit before sending. It may attach technical diagnostics about crashes and launches (device model, iOS version, and crash reports the system recorded for this app). No journal content, photo, or measurement is included. Nothing is sent unless you tap Send, and the message goes to the developer's email address like any other email. It is never used for advertising or shared with anyone.</p>
+<p>MealScape keeps up to the <strong>five most recent diagnostic reports</strong> that iOS provides for the app, even when App Monitoring is off. These reports stay on your device until newer reports replace them or you delete the app.</p>
+<p>If you choose <strong>Send Feedback</strong>, you can review and edit the email before sending it. The draft includes technical details such as your device model and iOS version. Apple's Mail composer can also attach the reports. MealScape includes no journal content, photos or measurements. The developer receives the message only if you send it. It is never used for advertising or shared with anyone. The developer keeps the email and any attachments in the support mailbox until deleted. The local report limit and App Monitoring settings do not affect this copy.</p>
 <h2>Exporting and sharing</h2>
 <p>Export writes a zip containing your entries as plain JSON and your photos as JPEG files, and hands it to the iOS share sheet. Sharing a single entry works the same way. Where those files go is entirely your choice — the app does not upload them anywhere.</p>
 <h2>App monitoring (diagnostics)</h2>
@@ -56,13 +57,14 @@ footer { margin-top:3rem; padding-top:1.1rem; border-top:1px solid var(--rule);
 <ul>
 <li>App version and build, device model, iOS version, screen size, and network type (Wi-Fi or cellular).</li>
 <li>How long the app took to launch, and timings for the screens you open.</li>
-<li>Interactions as anonymous events — that a tap or a screen change happened, not what you typed or logged.</li>
+<li>Interactions as events — that a tap or a screen change happened, not what you typed or logged.</li>
 <li>Crashes and errors, including crash reports and counts of failed network requests.</li>
 <li>A randomly generated installation identifier and session identifier, so events from one run of the app can be grouped together. This is not your Apple ID, not your name, and not the device's advertising identifier.</li>
 <li>Because the app contacts the monitoring service over the internet, that service necessarily sees your device's IP address — that is unavoidable in making any network request. MealScape asks the service for its lower of two collection levels, which excludes location and behavioural profiling, but we cannot promise the IP itself is never used to infer an approximate region.</li>
 </ul>
 <p><strong>What it never sends:</strong> your entries, photos, notes, hashtags, measurements, height, calorie values, or any text you type. Screen and session recording is switched off.</p>
 <p>This data is used only to find and fix problems and to improve MealScape. It is not used for advertising, not sold, and not shared with anyone beyond the monitoring provider that stores it on the developer's behalf.</p>
+<p><strong>How long monitoring data is kept.</strong> The provider keeps diagnostics for the retention period configured for each type of data in MealScape's monitoring service. The default for user events and sessions is <strong>35 days</strong> and can be extended. Turning off App Monitoring stops new collection. Records already sent remain subject to their retention period.</p>
 <h2>AI features (optional)</h2>
 <p>MealScape can detect what is in a meal photo, estimate calories, and answer questions about your journal in <strong>Ask MealScape</strong>. These features use Anthropic's Claude API with <strong>an API key you create and pay for yourself</strong>. MealScape has no AI server of its own and sells no AI subscription.</p>
 <p><strong>They are off by default.</strong> Nothing in this section happens unless you switch on <strong>Settings → AI Settings</strong>, agree to the consent screen that explains it, and add your own key. You can switch AI off or remove the key at any time.</p>
@@ -81,6 +83,7 @@ footer { margin-top:3rem; padding-top:1.1rem; border-top:1px solid var(--rule);
 <p>MealScape is not directed at children. It has no account and asks for no personal information from anyone, including children. The only data that can leave the device is the technical app diagnostics and, if AI features are switched on with your own key, the AI requests described above — both off unless switched on.</p>
 <h2>Deleting your data</h2>
 <p>Deleting the app removes the local copy. To delete the iCloud copy, use Settings → your name → iCloud → Manage Account Storage on your device, or delete individual entries in the app before deleting it.</p>
+<p>To request deletion of a feedback email, its attachments or monitoring data, email <a href="mailto:mealscape@fastmail.com">mealscape@fastmail.com</a>. For feedback, include the address you sent it from and the approximate date. For monitoring, include the approximate date and time of the issue and your time zone. Monitoring identifiers change with each session, so we may be unable to identify or delete individual records.</p>
 <h2>Changes</h2>
 <p>If this policy ever changes, the updated version will be posted at this address with a new date at the top.</p>
 <h2>Contact</h2>
